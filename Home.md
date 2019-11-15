@@ -1,1 +1,1 @@
-Welcome to the SimpleDiff wiki!
+[Development Process](https://github.com/itsAlexNguyen/SimpleDiff/wiki/Development-Process)
